@@ -1,0 +1,55 @@
+src/netskope_cli/core/version_check.py
+  s_d5ffaff9fdabe4::t_e80db46cad4a07 85-86,89-93
+tests/unit/test_status_cmd.py
+  s_d5ffaff9fdabe4::t_da52fbd615b2b9 305,342,383,433,462
+src/netskope_cli/commands/config_cmd.py
+  s_d5ffaff9fdabe4::t_88cace631546ad 665
+  s_d5ffaff9fdabe4::t_d6fb57ebccbf97 692,697
+tests/unit/test_client.py
+  s_d5ffaff9fdabe4::t_472557854b355d 6,8
+  s_d5ffaff9fdabe4::t_9d706a256501a1 450-458
+tests/unit/test_config.py
+  s_d5ffaff9fdabe4::t_989f69cfddc12b 303-316
+  s_d5ffaff9fdabe4::t_e3706f42d7fb06 5,8,20
+src/netskope_cli/core/config.py
+  s_d5ffaff9fdabe4::t_21d66e8a598f45 12
+  s_d5ffaff9fdabe4::t_8e7af9f2acb688 512-522
+src/netskope_cli/main.py
+  s_d5ffaff9fdabe4::t_aaa0c57b2f8b92 750-758
+src/netskope_cli/core/browser_auth.py
+  s_d5ffaff9fdabe4::t_e746e4c331b3ec 37-39
+CHANGELOG.md
+  s_4350b97f899f11::t_f70bd3758ab2d4 10-13
+src/netskope_cli/commands/docs_cmd.py
+  s_d5ffaff9fdabe4::t_27604e9f029d1e 233,239
+src/netskope_cli/core/client.py
+  s_d5ffaff9fdabe4::t_5f115efa8d86f1 179-181
+src/netskope_cli/commands/status_cmd.py
+  s_d5ffaff9fdabe4::t_e9846433ea8b9b 11
+  s_d5ffaff9fdabe4::t_8c2673ea1523aa 55-61,72-74,94-100,106-108,130-134,141-143,170,180-182,207-211,217-219,243,255-261,265,269-275,279-283,298-300,303
+  s_d5ffaff9fdabe4::t_4648ab8cd438cd 553
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b3557464f490e1252ce0f9ba5205db4f70ae1316",
+  "prompts": {},
+  "sessions": {
+    "s_4350b97f899f11": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4dfe93e6-56b7-46da-9dbc-2e3b7df24ff9",
+        "model": "auto-smart"
+      },
+      "human_author": "Carlos Peñas <carlos.penas_coupa@tonkean.com>"
+    },
+    "s_d5ffaff9fdabe4": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cc59309c-4c2b-4aba-aca7-27b4ae1867db",
+        "model": "auto-smart"
+      },
+      "human_author": "Carlos Peñas <carlos.penas_coupa@tonkean.com>"
+    }
+  }
+}
